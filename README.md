@@ -57,3 +57,7 @@ This repository documents my journey of learning web development from the ground
 
 ⦿ Reviewing and improving previous work
 
+# 📈 Progress
+
+This repository will be updated regularly as I learn new concepts and complete new projects.
+
