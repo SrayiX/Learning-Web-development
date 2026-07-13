@@ -39,7 +39,7 @@ This repository documents my journey of learning web development from the ground
 
 ⦿ DOM Manipulation
 
-## ⦿ APIs
+⦿ APIs
 
 ⦿ Front-end Frameworks 
 
