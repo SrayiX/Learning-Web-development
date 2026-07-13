@@ -25,7 +25,7 @@ This repository documents my journey of learning web development from the ground
 # 📚 Topics to be Covered 
 
 
-⦿ HTML
+⦿ [HTML](HTML/)
 
 ⦿ CSS
 
