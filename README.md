@@ -12,7 +12,7 @@ This repository documents my journey of learning web development from the ground
 # 🎯 Goals
 
 
-⦿ Learn the fundamentals of web development.- Learn the fundamentals of HTML by reading the [HTML Tutorial – GeeksforGeeks](https://www.geeksforgeeks.org/html-tutorial/)
+⦿ Learn the fundamentals of web development.
 
 ⦿ Build a strong foundation in front-end technologies.
 
