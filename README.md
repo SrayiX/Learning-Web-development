@@ -46,3 +46,14 @@ This repository documents my journey of learning web development from the ground
 ⦿ Back-end Development 
 
 # 🚀 Learning Approach
+
+⦿ Reading documentation
+
+⦿ Building small projects
+
+⦿ Practicing coding challenges
+
+⦿ Experimenting with new concepts
+
+⦿ Reviewing and improving previous work
+
