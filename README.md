@@ -3,28 +3,45 @@ A repository documenting my journey of learning web development through notes, p
 
 🌐 Learning Web Development
 
+
 Welcome to my Learning Web Development repository!
 
 This repository documents my journey of learning web development from the ground up. It serves as a place to organize my notes, practice exercises, mini-projects, and experiments as I continue improving my skills.
 
 🎯 Goals
 
+
 ⦿ Learn the fundamentals of web development.
+
 ⦿ Build a strong foundation in front-end technologies.
+
 ⦿ Create hands-on projects to reinforce concepts.
+
 ⦿ Explore modern tools, frameworks, and best practices.
+
 ⦿ Track my progress and maintain consistency.
 
+
 📚 Topics to be Covered
+
 
 ⦿ HTML
 
 ⦿ CSS
+
 ⦿ JavaScript
+
 ⦿ Responsive Web Design
+
 ⦿ Git & GitHub
+
 ⦿ Web Accessibility
+
 ⦿ DOM Manipulation
+
 ⦿ APIs
+
 ⦿ Front-end Frameworks 
+
 ⦿ Back-end Development 
+
